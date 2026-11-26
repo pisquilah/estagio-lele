@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Work on the Docks</title>
+<title>Por Que É Proibido Estagiar Na Grama</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,500..800&family=Cormorant+Garamond:wght@600&family=Source+Sans+3:wght@400;600;700&display=swap">
@@ -14,28 +14,29 @@
    COLOUR and TYPE: paleta da cidade de neon (azul-marinho, tinta noturna, vinho, magenta, rosa), a mesma nos dois temas; Archivo estreita + Source Sans 3
    LAYOUT: faixa do topo com título, perfil e contadores; coluna de até 980px com abas, filtros e lista */
 :root{color-scheme:dark;
-  --bg:#171c38;--card:#1e2547;--paper:#242d58;--ink:#f4eaf3;
-  --muted:#a9aed3;--line:#343f72;
-  --blue:#d9246e;--on-blue:#ffffff;
-  --band:#22336b;--on-band:#fdf0f7;--sun:#f07ab3;
-  --date:#a9bcff;--red:#ff4f93;
-  --green:#7fdcae;--teal:#ff4f93;--amber:#a9bcff;
-  --gray-soft:#3a2150;--wine:#7a1d45;
+  --bg:#15242b;--card:#213843;--paper:#27434f;--ink:#f6eadf;
+  --muted:#a3c2bb;--line:#36585f;
+  --blue:#da6d58;--on-blue:#ffffff;
+  --band:#213843;--on-band:#f6eadf;--sun:#feaf76;
+  --date:#74b3a8;--red:#f08a6c;
+  --green:#74b3a8;--teal:#feaf76;--amber:#74b3a8;
+  --gray-soft:#2c4d56;--wine:#da6d58;
   --f-d:"Archivo",system-ui,sans-serif;--f-t:"Cormorant Garamond",Garamond,Georgia,serif;--f-b:"Source Sans 3",system-ui,sans-serif}
 :root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--f-b);overflow-x:clip}
-.band{position:relative;overflow:hidden;background:linear-gradient(180deg,var(--band) 0%,#1c2650 70%,var(--bg) 100%);color:var(--on-band);padding:clamp(28px,4vw,52px) max(4vw,16px) clamp(22px,3vw,34px)}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:radial-gradient(circle,rgb(116 179 168 / .13) 0 1.05px,transparent 1.6px);background-size:10px 10px;-webkit-mask-image:linear-gradient(180deg,#000 0%,rgb(0 0 0 / .4) 17%,#000 33%,rgb(0 0 0 / .45) 51%,#000 68%,rgb(0 0 0 / .35) 85%,#000 100%);mask-image:linear-gradient(180deg,#000 0%,rgb(0 0 0 / .4) 17%,#000 33%,rgb(0 0 0 / .45) 51%,#000 68%,rgb(0 0 0 / .35) 85%,#000 100%)}
+.band{position:relative;overflow:hidden;background:linear-gradient(180deg,rgb(14 26 32 / .55) 0%,rgb(14 26 32 / 0) 100%);color:var(--on-band);padding:clamp(28px,4vw,52px) max(4vw,16px) clamp(22px,3vw,34px)}
 .band .inner{position:relative;max-width:980px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
-.globe{position:absolute;right:max(8px,calc(50% - 510px));top:50%;transform:translateY(-50%);width:min(320px,48vw);aspect-ratio:1;color:#ff3d8b;opacity:.62;pointer-events:none;filter:drop-shadow(0 0 7px #ff3d8b)}
+.globe{position:absolute;right:max(8px,calc(50% - 510px));top:50%;transform:translateY(-50%);width:min(320px,48vw);aspect-ratio:1;color:#feaf76;opacity:.62;pointer-events:none;filter:drop-shadow(0 0 7px #feaf76)}
 .wrap{max-width:980px;margin:0 auto;padding:22px max(4vw,16px) 64px;display:flex;flex-direction:column;gap:20px}
-h1{font:600 clamp(40px,7.4vw,68px)/1 var(--f-t);letter-spacing:-.005em;margin:0;color:#fff;text-wrap:balance;max-width:11.5em;text-shadow:0 0 18px rgb(255 61 139 / .45)}
-.tag{margin:8px 0 0;font:600 18px var(--f-b);color:#a9bcff;letter-spacing:.01em}
+h1{font:600 clamp(35px,6.85vw,63px)/1 var(--f-t);letter-spacing:-.005em;margin:0;color:#fff;text-wrap:balance;max-width:11.5em;text-shadow:0 0 18px rgb(254 175 118 / .4)}
+.tag{margin:8px 0 0;font:600 22px/1.2 var(--f-t);color:#74b3a8;letter-spacing:.01em}
 .who{margin:8px 0 0;color:var(--on-band);opacity:.86;font-size:15px;max-width:44em}
 .sync{margin:4px 0 0;font-size:14px;color:var(--on-band);opacity:.7}
 .quem{margin:10px 0 0;display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:14px;color:var(--on-band)}.quem span{opacity:.75;margin-right:4px}.qbtn{border:1px solid rgb(255 255 255 / .25);background:rgb(255 255 255 / .06);color:var(--on-band);border-radius:999px;padding:6px 12px;min-height:36px;font:600 14px var(--f-b);cursor:pointer}.qbtn[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
 .stats{display:flex;flex-wrap:wrap;gap:10px}
-.stat{flex:1 1 170px;border:1px solid rgb(255 255 255 / .16);border-radius:12px;padding:12px 14px;background:rgb(255 255 255 / .07);backdrop-filter:blur(2px)}
+.stat{flex:1 1 170px;border-radius:12px;padding:12px 14px;background:linear-gradient(160deg,rgb(255 255 255 / .09),rgb(255 255 255 / .02) 45%),rgb(33 56 67 / .5);-webkit-backdrop-filter:blur(12px) saturate(140%);backdrop-filter:blur(12px) saturate(140%);border:1px solid rgb(255 255 255 / .11);box-shadow:inset 0 1px 0 rgb(255 255 255 / .10),0 10px 28px rgb(0 0 0 / .28)}
 .stat b{display:block;font:800 30px/1.1 var(--f-d);font-stretch:82%;font-variant-numeric:tabular-nums;color:var(--on-band)}
 .stat span{font-size:14px;color:var(--on-band);opacity:.82}
 .stat.next b{color:var(--sun)}
@@ -49,9 +50,9 @@ button:focus-visible,select:focus-visible,textarea:focus-visible,input:focus-vis
 .chip small{font-weight:400;opacity:.8;margin-left:4px}
 .search{flex:1 1 200px;font:16px var(--f-b);color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:9px 16px;min-height:42px}
 .list{display:flex;flex-direction:column;gap:14px}
-.vaga{display:grid;grid-template-columns:7.2em minmax(0,1fr);border:1px solid var(--line);border-radius:14px;background:var(--card);overflow:hidden;box-shadow:0 1px 0 var(--line)}
+.vaga{display:grid;grid-template-columns:7.2em minmax(0,1fr);border-radius:14px;overflow:hidden;background:linear-gradient(160deg,rgb(255 255 255 / .09),rgb(255 255 255 / .02) 45%),rgb(33 56 67 / .5);-webkit-backdrop-filter:blur(12px) saturate(140%);backdrop-filter:blur(12px) saturate(140%);border:1px solid rgb(255 255 255 / .11);box-shadow:inset 0 1px 0 rgb(255 255 255 / .10),0 10px 28px rgb(0 0 0 / .28)}
 .vaga.off{opacity:.62}
-.due{background:var(--paper);border-right:1px dashed var(--line);padding:16px 10px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:2px}
+.due{background:rgb(255 255 255 / .035);border-right:1px dashed rgb(255 255 255 / .14);padding:16px 10px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:2px}
 .due .d{font:800 40px/1 var(--f-d);font-stretch:78%;color:var(--date);font-variant-numeric:tabular-nums}
 .due .m{font:700 15px var(--f-d);text-transform:lowercase;color:var(--date)}
 .due .left{margin-top:8px;font-size:13px;line-height:1.25;color:var(--muted)}
@@ -62,19 +63,25 @@ button:focus-visible,select:focus-visible,textarea:focus-visible,input:focus-vis
 .top h3{margin:0;font:700 20px/1.2 var(--f-d);font-stretch:92%}
 .org{margin:2px 0 0;color:var(--muted);font-size:15px}
 .stamp{font:800 13px var(--f-d);font-stretch:85%;text-transform:uppercase;letter-spacing:.04em;padding:5px 10px;border:2px solid currentColor;border-radius:6px;transform:rotate(-2deg);white-space:nowrap;color:var(--blue)}
-.s-Nova{color:#fdf0f7} .s-Avaliar{color:var(--amber)} .s-Inscrita,.s-Em{color:var(--teal)}
-.s-Aprovada{color:var(--green)} .s-Não,.s-Encerrada,.s-Prazo{color:var(--muted)}
+.s-nova{color:#f6dac0} .s-aberto{color:var(--amber)} .s-fe{color:var(--teal)} .s-off{color:var(--muted)}
+.seen{display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:8px 14px;border-radius:9px;border:2px solid var(--green);background:transparent;color:var(--green);font:700 15px var(--f-b);cursor:pointer}
+.seen:hover{background:rgb(116 179 168 / .14)}
+.toast button{margin-left:10px;border:1px solid rgb(255 255 255 / .6);background:transparent;color:#fff;border-radius:7px;padding:4px 10px;min-height:32px;font:700 14px var(--f-b);cursor:pointer}
 .facts{display:flex;flex-wrap:wrap;gap:6px}
-.fact{font-size:14px;background:var(--gray-soft);color:#f6dcec;border-radius:6px;padding:3px 9px}
+.fact{font-size:14px;background:var(--gray-soft);color:#f6dac0;border-radius:6px;padding:3px 9px}
 .req{margin:0;font-size:15px}
 .req b{font-weight:700}
 .obs{margin:0;font-size:14px;color:var(--muted)}
 .proof{margin:0;font-size:13px;color:var(--muted)}
 .actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:4px}
-.open{display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:8px 14px;border-radius:9px;background:var(--blue);color:var(--on-blue);font-weight:700;text-decoration:none;box-shadow:0 0 14px rgb(217 36 110 / .45)}
+.open{display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:8px 14px;border-radius:9px;background:var(--blue);color:var(--on-blue);font-weight:700;text-decoration:none;box-shadow:0 0 14px rgb(218 109 88 / .4)}
 label.st{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--muted)}
 select{font:600 15px var(--f-b);color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:9px;padding:8px 10px;min-height:42px}
 details.notes summary{cursor:pointer;font-size:14px;color:var(--sun);font-weight:600;padding:6px 0}
+.noteact{display:flex;align-items:center;gap:12px;margin-top:8px;flex-wrap:wrap}
+.savenote{min-height:40px;padding:8px 16px;border-radius:9px;border:1px solid var(--blue);background:var(--blue);color:#fff;font:700 15px var(--f-b);cursor:pointer}
+.savenote:disabled{background:transparent;border-color:var(--line);color:var(--muted);cursor:default}
+.nstat{font-size:14px;color:var(--muted)}.nstat.dirty{color:var(--sun);font-weight:600}
 textarea{width:100%;font:16px/1.45 var(--f-b);color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:10px 12px;min-height:5em;resize:vertical}
 .empty{border:1px dashed var(--line);border-radius:14px;padding:28px 20px;text-align:center;color:var(--muted)}
 .empty b{display:block;color:var(--ink);font:700 19px var(--f-d);margin-bottom:6px}
@@ -85,11 +92,22 @@ textarea{width:100%;font:16px/1.45 var(--f-b);color:var(--ink);background:var(--
 .src .k{color:var(--muted);font-size:14px}
 .src a{grid-row:1/span 3;grid-column:2;align-self:start;color:var(--sun);font-weight:700;min-height:44px;display:inline-flex;align-items:center}
 .crit{display:grid;gap:14px}
-.crit section{border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:var(--card)}
+.crit section{border-radius:14px;padding:16px 18px;background:linear-gradient(160deg,rgb(255 255 255 / .09),rgb(255 255 255 / .02) 45%),rgb(33 56 67 / .5);-webkit-backdrop-filter:blur(12px) saturate(140%);backdrop-filter:blur(12px) saturate(140%);border:1px solid rgb(255 255 255 / .11);box-shadow:inset 0 1px 0 rgb(255 255 255 / .10),0 10px 28px rgb(0 0 0 / .28)}
 .crit h2{margin:0 0 8px;font:800 20px var(--f-d);font-stretch:85%;color:var(--sun)}
 .crit ul{margin:0;padding-left:1.2em}.crit li{margin:4px 0}
+.tuto{border-radius:14px;background:linear-gradient(160deg,rgb(255 255 255 / .09),rgb(255 255 255 / .02) 45%),rgb(33 56 67 / .5);-webkit-backdrop-filter:blur(12px) saturate(140%);backdrop-filter:blur(12px) saturate(140%);border:1px solid rgb(255 255 255 / .11);box-shadow:inset 0 1px 0 rgb(255 255 255 / .10),0 10px 28px rgb(0 0 0 / .28)}
+.tuto summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:16px 18px;min-height:56px;cursor:pointer}
+.tuto summary::-webkit-details-marker{display:none}
+.tuto summary h2{margin:0;font:800 20px var(--f-d);font-stretch:85%;color:var(--sun)}
+.sw{display:inline-flex;align-items:center;gap:10px;font:600 14px var(--f-b);color:var(--muted);white-space:nowrap}
+.sw i{position:relative;width:44px;height:24px;border-radius:999px;background:var(--line);transition:background .2s}
+.sw i::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:var(--ink);transition:transform .2s}
+.tuto[open] .sw i{background:var(--blue)}.tuto[open] .sw i::after{transform:translateX(20px)}
+.sw .on{display:none}.tuto[open] .sw .on{display:inline}.tuto[open] .sw .off{display:none}
+.tuto ol{margin:0;padding:0 18px 18px 2.4em;display:grid;gap:12px}
+.tuto li b{color:var(--ink)}.tuto li p{margin:2px 0 0;color:var(--muted);font-size:15px}
 .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--blue);color:#fff;padding:10px 16px;border-radius:10px;font-size:15px;max-width:calc(100% - 32px)}
-@media(max-width:600px){.globe{width:210px;top:8px;right:-18px;transform:none;opacity:.42}.stat{flex-basis:100px;padding:10px 11px}.stat b{font-size:24px}.stat span{font-size:13px;line-height:1.3;display:block}.vaga{grid-template-columns:1fr}.due{flex-direction:row;justify-content:flex-start;gap:8px;border-right:0;border-bottom:1px dashed var(--line);padding:10px 16px;align-items:baseline}.due .d{font-size:30px}.due .left{margin:0 0 0 auto}.src{grid-template-columns:1fr}.src a{grid-row:auto;grid-column:auto}}
+@media(max-width:600px){.globe{width:210px;top:8px;right:-18px;transform:none;opacity:.42}.stat{flex-basis:100px;padding:10px 11px}.stat b{font-size:24px}.stat span{font-size:13px;line-height:1.3;display:block}.vaga{grid-template-columns:1fr}.due{flex-direction:row;justify-content:flex-start;gap:8px;border-right:0;border-bottom:1px dashed rgb(255 255 255 / .14);padding:10px 16px;align-items:baseline}.due .d{font-size:30px}.due .left{margin:0 0 0 auto}.src{grid-template-columns:1fr}.src a{grid-row:auto;grid-column:auto}}
 @media(prefers-reduced-motion:no-preference){.vaga{transition:opacity .2s}}
 </style>
 </head>
@@ -106,7 +124,7 @@ textarea{width:100%;font:16px/1.45 var(--f-b);color:var(--ink);background:var(--
   </svg>
   <div class="inner">
     <div>
-      <h1>Work on the Docks</h1>
+      <h1>Por Que É Proibido Estagiar Na Grama</h1>
       <p class="tag">Todas as Vagas do Mundo</p>
       <p class="who">Letícia Santiago · Ciências Sociais, Unifesp Guarulhos · 7º semestre em diante · Guarulhos, São Paulo ou remoto</p>
       <p class="sync" id="sync">Carregando…</p>
@@ -118,8 +136,8 @@ textarea{width:100%;font:16px/1.45 var(--f-b);color:var(--ink);background:var(--
 <div class="wrap">
   <nav class="tabs" role="tablist">
     <button role="tab" data-v="vagas" aria-selected="true">Vagas</button>
-    <button role="tab" data-v="fontes" aria-selected="false">Onde procurar</button>
-    <button role="tab" data-v="criterios" aria-selected="false">Como a lista funciona</button>
+    <button role="tab" data-v="fontes" aria-selected="false">Fontes</button>
+    <button role="tab" data-v="criterios" aria-selected="false">Como funciona?</button>
   </nav>
   <section id="v-vagas">
     <div class="filters" id="filters"></div>
@@ -128,6 +146,24 @@ textarea{width:100%;font:16px/1.45 var(--f-b);color:var(--ink);background:var(--
   <section id="v-fontes" hidden></section>
   <section id="v-criterios" hidden>
     <div class="crit">
+      <details class="tuto"><summary><h2>Tutorial: como usar essa porra</h2><span class="sw"><span class="off">Mostrar</span><span class="on">Ocultar</span><i aria-hidden="true"></i></span></summary>
+      <ol>
+        <li><b>Diga quem está usando.</b><p>No topo, toque em Letícia ou Gabriel. O site lembra neste aparelho e registra quem mudou cada carimbo.</p></li>
+        <li><b>Veja as vagas novas.</b><p>Toda segunda a busca automática traz vagas conferidas para a aba Novas. Leia o card e use “Abrir vaga ↗” para ver o edital.</p></li>
+        <li><b>Marque como vista.</b><p>Clique em “✓ Vista” e a vaga vai para Em aberto. Se clicar sem querer, use “Desfazer” no aviso que aparece embaixo.</p></li>
+        <li><b>Mude o carimbo conforme o processo anda.</b><p>Em Em aberto, cada vaga tem a caixa Carimbo: Em aberto (ainda decidindo), Inscrita, Em seleção ou Descartada. As vagas Em seleção aparecem primeiro, depois as Inscritas.</p></li>
+        <li><b>Anote o que importa.</b><p>Abra “Anotações” no card para escrever documentos pedidos, datas de prova e contatos. Clique em “Salvar anotação” para guardar; enquanto não salvar, aparece “Não salvo”.</p></li>
+        <li><b>Fique de olho no prazo.</b><p>A data grande à esquerda é o prazo de inscrição. Fica vermelha quando faltam 7 dias ou menos. Vaga sem inscrição cujo prazo passou vai para Descartadas e encerradas.</p></li>
+        <li><b>Use os filtros e a busca.</b><p>Os botões acima da lista separam as vagas por carimbo, com a contagem ao lado. A busca procura em instituição, área, requisitos e anotações.</p></li>
+        <li><b>Leia os contadores do topo.</b><p>Avaliando: novas e em aberto sem inscrição. Botando fé: inscrita ou em seleção. Próximo prazo: a inscrição que fecha primeiro.</p></li>
+        <li><b>Procure por conta própria em Fontes.</b><p>A aba Fontes lista onde costumam aparecer vagas para Ciências Sociais, com o jeito de procurar em cada lugar.</p></li>
+        <li><b>Tudo fica sincronizado.</b><p>As mudanças de um aparecem para o outro em até um minuto. Se quiser ver na hora, recarregue a página.</p></li>
+      </ol></details>
+      <section><h2>Atualização</h2><ul>
+        <li>Toda segunda de manhã uma busca automática acrescenta vagas novas com o carimbo <b>Nova</b>.</li>
+        <li>Vaga nova fica na aba <b>Novas</b> até alguém clicar em <b>Vista</b>. Aí ela vai para <b>Em aberto</b> e pode ser marcada como Inscrita, Em seleção ou Descartada.</li>
+        <li>Vagas novas ou em aberto sem inscrição cujo prazo passou aparecem como <b>Prazo encerrado</b>.</li>
+        <li>O carimbo e as anotações ficam salvos numa planilha do Gabriel. Quem tem o link do site pode mudar, e a mudança aparece para os dois em até um minuto.</li></ul></section>
       <section><h2>Só entra vaga conferida na fonte</h2><ul>
         <li>A busca abre o edital ou a página da própria vaga, não só o resultado da busca.</li>
         <li>Ciências Sociais precisa estar escrito na lista de cursos, ou a vaga precisa dizer "qualquer curso". "Humanas" ou "áreas afins" sem lista não contam.</li>
@@ -137,10 +173,6 @@ textarea{width:100%;font:16px/1.45 var(--f-b);color:var(--ink);background:var(--
         <li>Vagas só até o 4º semestre, ou só para 2º e 3º ano.</li>
         <li>Programas de empresas que pedem formatura a partir de 2028 (Vivo, Scania e FSB 2027 pedem).</li>
         <li>A Prefeitura de São Paulo exige pelo menos 6 meses de curso restantes na contratação.</li></ul></section>
-      <section><h2>Atualização</h2><ul>
-        <li>Toda segunda de manhã uma busca automática acrescenta vagas novas com o carimbo <b>Nova</b>.</li>
-        <li>Vagas com carimbo Nova ou Avaliar cujo prazo passou aparecem como <b>Prazo encerrado</b>.</li>
-        <li>O carimbo e as anotações ficam salvos numa planilha do Gabriel. Quem tem o link do site pode mudar, e a mudança aparece para os dois em até um minuto.</li></ul></section>
     </div>
   </section>
 </div>
@@ -148,9 +180,11 @@ textarea{width:100%;font:16px/1.45 var(--f-b);color:var(--ink);background:var(--
 <script>
 {
 const API="https://script.google.com/macros/s/AKfycbzpKO_uY360SF_sqLlQlVlIr9NLC6tlbTin4PTAKjVNaJVPn519tqu-H0XnDPSAjHflHg/exec",KEY="8QNRBZouY6nFd0kRwyahpuug";
-const STATUSES=["Nova","Avaliar","Inscrita","Em seleção","Aprovada","Não passou","Não serve","Encerrada"];
-const ACTIVE=new Set(["Nova","Avaliar","Inscrita","Em seleção","Aprovada"]);
-const FILTERS=[["ativas","Em aberto"],["Nova","Novas"],["Avaliar","Avaliar"],["Inscrita","Inscrita"],["Em seleção","Em seleção"],["fora","Descartadas e encerradas"],["todas","Todas"]];
+const STATUSES=["Em aberto","Inscrita","Em seleção","Descartada"];
+const LEGACY={"Avaliar":"Em aberto","Aprovada":"Em seleção","Não passou":"Descartada","Não serve":"Descartada","Encerrada":"Descartada"};
+const OPEN=new Set(["Em aberto","Inscrita","Em seleção"]);
+const STAMP={"Nova":"s-nova","Em aberto":"s-aberto","Inscrita":"s-fe","Em seleção":"s-fe","Descartada":"s-off","Prazo encerrado":"s-off"};
+const FILTERS=[["Nova","Novas"],["aberto","Em aberto"],["Inscrita","Inscrita"],["Em seleção","Em seleção"],["fora","Descartadas e encerradas"],["todas","Todas"]];
 const MES=["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"];
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safeUrl=u=>typeof u==="string"&&u.startsWith("https://")?u:"";
@@ -159,35 +193,34 @@ const today=()=>{const d=new Date();d.setHours(0,0,0,0);return d};
 const pd=s=>{if(typeof s!=="string"||!/^\d{4}-\d{2}-\d{2}$/.test(s))return null;const[y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d)};
 const br=s=>{const d=pd(s);return d?`${String(d.getDate()).padStart(2,"0")}/${String(d.getMonth()+1).padStart(2,"0")}/${d.getFullYear()}`:""};
 const daysLeft=s=>{const d=pd(s);return d?Math.round((d-today())/864e5):null};
-let vagas=[],fontes=[],meta={},filter="ativas",q="",canWrite=true,loadedV=false;
-try{filter=localStorage.getItem("mural-filtro")||"ativas"}catch(_){}
-let tt;const toast=t=>{const el=$("toast");el.textContent=t;el.hidden=false;clearTimeout(tt);tt=setTimeout(()=>el.hidden=true,2800)};
+const drafts={};let vagas=[],fontes=[],meta={},filter="aberto",q="",canWrite=true,loadedV=false;
+let tt,undoFn=null;const toast=(t,undo)=>{const el=$("toast");el.textContent=t;undoFn=undo||null;if(undo){const b=document.createElement("button");b.textContent="Desfazer";b.id="undo";el.append(b)}el.hidden=false;clearTimeout(tt);tt=setTimeout(()=>{el.hidden=true;undoFn=null},undo?6000:2800)};
 
-function shown(v){const st=v.status||"Nova",dl=daysLeft(v.prazo);
-  if((st==="Nova"||st==="Avaliar")&&dl!==null&&dl<0)return"Prazo encerrado";return st}
-function isActive(v){return ACTIVE.has(shown(v))}
-function matches(v){const s=shown(v);
-  if(filter==="ativas"&&!isActive(v))return false;
-  if(filter==="fora"&&isActive(v))return false;
-  if(!["ativas","fora","todas"].includes(filter)&&s!==filter)return false;
+const norm=st=>{st=st||"Nova";return LEGACY[st]||st};
+function shown(v){const st=norm(v.status),dl=daysLeft(v.prazo);
+  if((st==="Nova"||st==="Em aberto")&&dl!==null&&dl<0)return"Prazo encerrado";return st}
+function isOff(v){const s=shown(v);return s==="Descartada"||s==="Prazo encerrado"}
+function inF(v,k){const s=shown(v);return k==="todas"?true:k==="fora"?isOff(v):k==="aberto"?OPEN.has(s):s===k}
+function matches(v){
+  if(!inF(v,filter))return false;
   if(q){const hay=[v.titulo,v.instituicao,v.area,v.local,v.requisitos,v.obs,v.nota].join(" ").toLowerCase();if(!hay.includes(q))return false}
   return true}
-function count(k){return vagas.filter(v=>k==="ativas"?isActive(v):k==="fora"?!isActive(v):k==="todas"?true:shown(v)===k).length}
+function count(k){return vagas.filter(v=>inF(v,k)).length}
 
-function renderStats(){const act=vagas.filter(isActive);
-  const next=act.filter(v=>daysLeft(v.prazo)!==null&&daysLeft(v.prazo)>=0).sort((a,b)=>a.prazo.localeCompare(b.prazo))[0];
-  const ins=vagas.filter(v=>["Inscrita","Em seleção"].includes(v.status)).length;
+function renderStats(){const act=vagas.filter(v=>["Nova","Em aberto"].includes(shown(v)));
+  const next=vagas.filter(v=>!isOff(v)).filter(v=>daysLeft(v.prazo)!==null&&daysLeft(v.prazo)>=0).sort((a,b)=>a.prazo.localeCompare(b.prazo))[0];
+  const ins=vagas.filter(v=>["Inscrita","Em seleção"].includes(shown(v))).length;
   $("stats").innerHTML=`<div class="stat"><b>${act.length}</b><span>Avaliando</span></div>
   <div class="stat"><b>${ins}</b><span>Botando fé (Inscrita ou Em Seleção)</span></div>
-  <div class="stat next"><b>${next?esc(br(next.prazo).slice(0,5)):"—"}</b><span>${next?"próximo prazo: "+esc(next.instituicao):"nenhum prazo pela frente"}</span></div>`}
+  <div class="stat next"><b>${next?esc(br(next.prazo).slice(0,5)):"—"}</b><span>${next?"Próximo prazo: "+esc(next.instituicao):"Nenhum prazo pela frente"}</span></div>`}
 
 function renderFilters(){$("filters").innerHTML=FILTERS.map(([k,l])=>`<button class="chip" data-f="${esc(k)}" aria-pressed="${filter===k}">${esc(l)}<small>${count(k)}</small></button>`).join("")+
   `<input class="search" id="q" type="search" placeholder="Buscar por instituição, área, requisito…" value="${esc(q)}" aria-label="Buscar">`}
 
-function card(v){const s=shown(v),dl=daysLeft(v.prazo),d=pd(v.prazo),off=!isActive(v);
+function card(v){const s=shown(v),dl=daysLeft(v.prazo),d=pd(v.prazo),off=isOff(v),st=norm(v.status);
   const dueCls=dl===null?"":dl<0?"past":dl<=7?"soon":"";
   const left=dl===null?"sem prazo":dl<0?"encerrou":dl===0?"encerra hoje":dl===1?"falta 1 dia":`faltam ${dl} dias`;
-  const url=safeUrl(v.link);const stCls="s-"+s.split(" ")[0];
+  const url=safeUrl(v.link);const stCls=STAMP[s]||"s-off";
   const facts=[v.area,v.local,v.bolsa].filter(Boolean).map(f=>`<span class="fact">${esc(f)}</span>`).join("");
   return`<article class="vaga${off?" off":""}">
   <div class="due ${dueCls}"><span class="d">${d?String(d.getDate()).padStart(2,"0"):"—"}</span><span class="m">${d?MES[d.getMonth()]+" "+d.getFullYear():""}</span><span class="left">${esc(left)}</span></div>
@@ -200,15 +233,16 @@ function card(v){const s=shown(v),dl=daysLeft(v.prazo),d=pd(v.prazo),off=!isActi
     ${v.alteradoPor?`<p class="proof">Carimbo mudado por ${esc(v.alteradoPor)}${v.alteradoEm?" em "+esc(br(String(v.alteradoEm).slice(0,10))):""}</p>`:""}
     <div class="actions">
       ${url?`<a class="open" href="${esc(url)}" target="_blank" rel="noopener">Abrir vaga ↗</a>`:""}
-      <label class="st">Carimbo <select data-id="${esc(v.id)}" ${canWrite?"":"disabled"}>${STATUSES.map(o=>`<option${o===(v.status||"Nova")?" selected":""}>${esc(o)}</option>`).join("")}</select></label>
+      ${st==="Nova"?`<button class="seen" data-id="${esc(v.id)}" ${canWrite?"":"disabled"}>✓ Vista</button>`:`<label class="st">Carimbo <select data-id="${esc(v.id)}" ${canWrite?"":"disabled"}>${STATUSES.map(o=>`<option${o===st?" selected":""}>${esc(o)}</option>`).join("")}</select></label>`}
     </div>
-    <details class="notes"${v.nota?" open":""}><summary>Anotações</summary><textarea data-id="${esc(v.id)}" placeholder="Documentos pedidos, datas de prova, contatos…" ${canWrite?"":"disabled"}>${esc(v.nota)}</textarea></details>
+    <details class="notes"${v.nota||(v.id in drafts)?" open":""}><summary>Anotações</summary><textarea data-id="${esc(v.id)}" placeholder="Documentos pedidos, datas de prova, contatos…" ${canWrite?"":"disabled"}>${esc(v.id in drafts?drafts[v.id]:v.nota)}</textarea>
+      <div class="noteact"><button class="savenote" data-id="${esc(v.id)}" ${v.id in drafts&&canWrite?"":"disabled"}>Salvar anotação</button><span class="nstat${v.id in drafts?" dirty":""}">${v.id in drafts?"Não salvo":""}</span></div></details>
   </div></article>`}
 
 function renderList(){const l=$("list");
   if(!loadedV){l.innerHTML=`<div class="empty"><b>Carregando vagas…</b></div>`;return}
-  const rows=vagas.filter(matches).sort((a,b)=>{const ai=isActive(a)?0:1,bi=isActive(b)?0:1;if(ai!==bi)return ai-bi;return(a.prazo||"9999").localeCompare(b.prazo||"9999")});
-  l.innerHTML=rows.length?rows.map(card).join(""):vagas.length?`<div class="empty"><b>Nada neste filtro</b>Troque o filtro acima ou limpe a busca.</div>`:`<div class="empty"><b>Ainda não há vagas no mural</b>A busca de segunda-feira acrescenta as vagas conferidas.</div>`}
+  const rows=vagas.filter(matches).sort((a,b)=>{const ai=isOff(a)?1:0,bi=isOff(b)?1:0;if(ai!==bi)return ai-bi;if(filter==="aberto"||filter==="todas"){const R={"Em seleção":0,"Inscrita":1},ra=R[shown(a)]??2,rb=R[shown(b)]??2;if(ra!==rb)return ra-rb}return(a.prazo||"9999").localeCompare(b.prazo||"9999")});
+  l.innerHTML=rows.length?rows.map(card).join(""):vagas.length?(filter==="Nova"&&!q?`<div class="empty"><b>Nenhuma vaga nova</b>Tudo já foi visto. A busca de segunda traz as próximas.</div>`:`<div class="empty"><b>Nada neste filtro</b>Troque o filtro acima ou limpe a busca.</div>`):`<div class="empty"><b>Ainda não há vagas no mural</b>A busca de segunda-feira acrescenta as vagas conferidas.</div>`}
 
 function renderFontes(){const el=$("v-fontes");
   if(!fontes.length){el.innerHTML=`<div class="empty"><b>Sem fontes cadastradas</b></div>`;return}
@@ -219,21 +253,29 @@ function renderFontes(){const el=$("v-fontes");
     <p><span class="k">Como procurar:</span> ${esc(f.comoProcurar)}</p>
     ${f.ultimoSinal?`<p><span class="k">Último sinal visto:</span> ${esc(f.ultimoSinal)}</p>`:""}</div>`}).join("")}</div>`}).join("")}
 
-function renderSync(){$("sync").textContent=meta.ultimaBusca?`Última busca: ${br(meta.ultimaBusca)}${meta.resumo?" · "+meta.resumo:""}`:"Ainda sem busca registrada"}
+function fmtBusca(x){x=String(x||"").trim();const p2=n=>String(n).padStart(2,"0");
+  if(/(Z|[+-]\d{2}:?\d{2})$/.test(x)){const d=new Date(x);if(!isNaN(d))return`${p2(d.getDate())}/${p2(d.getMonth()+1)}/${d.getFullYear()} às ${p2(d.getHours())}h${p2(d.getMinutes())}`}
+  const m=x.match(/^(\d{4})-(\d{2})-(\d{2})(?:[T ](\d{2}):(\d{2}))?/);if(!m)return x;
+  return`${m[3]}/${m[2]}/${m[1]}${m[4]?` às ${m[4]}h${m[5]}`:""}`}
+function renderSync(){if(!meta.ultimaBusca){$("sync").textContent="Ainda sem busca registrada";return}
+  let t=fmtBusca(meta.ultimaBusca);const h=String(meta.horaBusca||"").match(/^(\d{1,2}):(\d{2})/);if(h&&!/ às /.test(t))t+=` às ${h[1].padStart(2,"0")}h${h[2]}`;
+  const tipo=String(meta.tipoBusca||"").toLowerCase();const como=tipo.startsWith("auto")?" · feita automaticamente pelo Claude":tipo==="manual"?" · feita à mão":"";
+  $("sync").textContent=`Última busca: ${t}${como}`}
 function render(){renderStats();renderFilters();renderList()}
 
 document.querySelector(".tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
   document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-selected",x===b));
   ["vagas","fontes","criterios"].forEach(v=>$("v-"+v).hidden=v!==b.dataset.v)});
-$("filters").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;filter=b.dataset.f;try{localStorage.setItem("mural-filtro",filter)}catch(_){}render()});
+$("filters").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;filter=b.dataset.f;render()});
 $("filters").addEventListener("input",e=>{if(e.target.id!=="q")return;q=e.target.value.trim().toLowerCase();renderList();
   document.querySelectorAll(".chip").forEach(c=>c.querySelector("small").textContent=count(c.dataset.f))});
 
-let quem="";try{quem=localStorage.getItem("odisseia-quem")||""}catch(_){}
+let quem="Letícia";try{quem=localStorage.getItem("odisseia-quem")||"Letícia"}catch(_){}
 function renderQuem(){$("quem").innerHTML=`<span>Quem está usando:</span>`+["Letícia","Gabriel"].map(n=>`<button class="qbtn" data-n="${n}" aria-pressed="${quem===n}">${n}</button>`).join("")}
 $("quem").addEventListener("click",e=>{const b=e.target.closest(".qbtn");if(!b)return;quem=b.dataset.n;try{localStorage.setItem("odisseia-quem",quem)}catch(_){}renderQuem()});
 const pending={};let lastOk=0;
 async function load(){
+  if(window.PREVIEW){const d=window.PREVIEW;vagas=d.vagas||[];fontes=d.fontes||[];meta=d.meta||{};loadedV=true;render();renderFontes();renderSync();return}
   if(!API.startsWith("https://")){$("sync").textContent="Site ainda não conectado à planilha.";loadedV=true;render();return}
   try{const r=await fetch(API+"?api=1&t="+Date.now());const d=await r.json();if(!d||!d.ok)throw new Error("resp");
     vagas=(d.vagas||[]).map(v=>pending[v.id]?{...v,...pending[v.id]}:v);fontes=d.fontes||[];meta=d.meta||{};loadedV=true;lastOk=Date.now();
@@ -242,7 +284,7 @@ async function load(){
   catch(e){if(!loadedV){loadedV=true;render();$("sync").textContent="Não consegui carregar as vagas agora. Tentando de novo em instantes."}
     else $("sync").textContent="Sem conexão com a planilha agora; tentando de novo."}}
 const queues={};
-async function write(id,patch){pending[id]={...(pending[id]||{}),...patch};const qq=queues[id]||(queues[id]={busy:false,next:{}});
+async function write(id,patch){if(window.PREVIEW)return;pending[id]={...(pending[id]||{}),...patch};const qq=queues[id]||(queues[id]={busy:false,next:{}});
   Object.assign(qq.next,patch);if(qq.busy)return;qq.busy=true;
   while(Object.keys(qq.next).length){const body=qq.next;qq.next={};
     let ok=false;for(let t=0;t<2&&!ok;t++){try{const r=await fetch(API,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({key:KEY,action:"update",id,patch:body,por:quem})});const d=await r.json();ok=!!(d&&d.ok)}catch(_){await new Promise(r=>setTimeout(r,700))}}
@@ -253,9 +295,18 @@ async function write(id,patch){pending[id]={...(pending[id]||{}),...patch};const
 $("list").addEventListener("change",e=>{const s=e.target.closest("select[data-id]");if(!s)return;
   if(!quem)toast("Dica: escolha no topo quem está usando, para registrar quem mudou.");
   const v=vagas.find(x=>x.id===s.dataset.id);if(v){v.status=s.value}write(s.dataset.id,{status:s.value});render()});
-const timers={};
+function setStatus(id,status){const v=vagas.find(x=>x.id===id);if(v)v.status=status;write(id,{status});render()}
+$("list").addEventListener("click",e=>{const b=e.target.closest(".seen");if(!b)return;
+  if(!quem)toast("Dica: escolha no topo quem está usando, para registrar quem mudou.");
+  const id=b.dataset.id;setStatus(id,"Em aberto");setTimeout(()=>toast("Vaga movida para Em aberto.",()=>setStatus(id,"Nova")),quem?0:1500)});
+$("toast").addEventListener("click",e=>{if(e.target.id!=="undo"||!undoFn)return;const f=undoFn;undoFn=null;$("toast").hidden=true;f()});
+function noteUI(id,dirty,msg){const b=$("list").querySelector(`.savenote[data-id="${CSS.escape(id)}"]`);if(!b)return;b.disabled=!dirty;const st=b.nextElementSibling;st.textContent=msg;st.classList.toggle("dirty",dirty)}
 $("list").addEventListener("input",e=>{const t=e.target.closest("textarea[data-id]");if(!t)return;const id=t.dataset.id;
-  const v=vagas.find(x=>x.id===id);if(v)v.nota=t.value;clearTimeout(timers[id]);timers[id]=setTimeout(()=>write(id,{nota:t.value}),900)});
+  const v=vagas.find(x=>x.id===id);if(v&&t.value===(v.nota||"")){delete drafts[id];noteUI(id,false,"")}else{drafts[id]=t.value;noteUI(id,true,"Não salvo")}});
+$("list").addEventListener("click",async e=>{const b=e.target.closest(".savenote");if(!b||b.disabled)return;const id=b.dataset.id;if(!(id in drafts))return;
+  const txt=drafts[id];const v=vagas.find(x=>x.id===id);delete drafts[id];if(v)v.nota=txt;noteUI(id,false,"Salvando…");
+  await write(id,{nota:txt});const failed=pending[id]&&("nota" in pending[id]);
+  if(failed){drafts[id]=txt;noteUI(id,true,"Não salvou. Tente de novo.")}else noteUI(id,false,"Salvo ✓")});
 document.addEventListener("visibilitychange",()=>{if(!document.hidden&&Date.now()-lastOk>15000)load()});
 renderQuem();render();renderFontes();load();setInterval(()=>{if(!document.hidden)load()},45000);
 }
